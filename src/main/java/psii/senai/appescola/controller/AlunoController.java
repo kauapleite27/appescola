@@ -1,9 +1,9 @@
-package psii.senai.appescola.repository;
+package psii.senai.appescola.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
-import psii.senai.appescola.model.Aluno;
-import psii.senai.appescola.repository.AlunoRepository;
+
+import AlunoRepository;
 
 @Controller
 public class AlunoController {

@@ -1,4 +1,4 @@
-package psii.senai.appescola.repository;
+package psii.senai.appescola.controller;
 
 public @interface GetMapping {
 
